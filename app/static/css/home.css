@@ -1,0 +1,219 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+/* header{
+  position: relative;
+} */
+.a video{
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  object-fit: cover; 
+  
+  
+}
+.b{
+  position: absolute;
+   
+}
+.b .navbar{
+  position: absolute;
+  display: flex; 
+  justify-content: center;
+  z-index:10;
+  top: 0; 
+  left: 0;
+  padding: 0;
+    
+}
+
+.b img{
+  border-radius: 5px;
+  margin-left: 10px;  
+}
+.c{
+  z-index: 10;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 50px;
+}
+
+.c .c1 h6{
+    z-index: 10;
+    position: absolute;
+    top: 150px;
+    background-color: gray;
+    border-radius: 30px;
+    color: white;
+    padding-top:5px;
+    font-size: 12px;
+    padding-bottom: 0px;
+    
+}
+
+.c .c11 h1{
+    z-index: 10;
+    position: absolute;
+    top:200px;
+    color: rgb(180, 212, 75);
+    font-size: 50px;
+   
+}
+.c12 h1{
+    z-index: 10;
+    position: absolute;
+    top:250px;
+    color: white;
+    font-size: 50px;
+}
+.c2 h6{
+    z-index: 10;
+    position: absolute;
+    top: 350px;
+    color: white;
+    float: left;
+    text-align: left;
+   
+    
+}
+.c3{
+    z-index: 5;
+    position: absolute;
+    top: 400px;   
+    gap: 10px;
+   
+}
+.c4 .card{
+
+    border-radius: 10px;
+    z-index: 5;
+    position: absolute;
+    top: 250px;
+    margin-right: 50px;
+}
+.c4 img{
+    padding: 10px;
+    float: left;  
+    
+}
+.c4 button{
+    color: white;
+    background-color: black;
+}
+.d1{
+  z-index: 5;
+  position: absolute;
+  top: 430px;
+}
+.d{
+  z-index: 5;
+  position: absolute;
+  margin-left:60px;
+  top: 500px;
+}
+.e h5{
+  text-align: center;
+  color: gray;
+}
+.e .e1{
+  animation: ani 10s linear infinite reverse backwards;
+}
+@keyframes ani{
+ from{
+  margin-left: 5%;
+ }
+ to{
+  margin-left: 30%;
+ }
+}
+.e1 img{
+  gap: 50px;
+}
+.f .col{
+  text-align:left ;
+}
+.f button{
+  color: white;
+  background-color: black;
+  padding: 5px;
+}
+
+
+.g p{
+  font-size: small;
+  line-height: 15px;
+}
+.h{
+  z-index: 1;
+  position: relative;
+  background-color: black;
+  width: 100%;
+  height: 800px;
+
+}
+.h1{
+  z-index: 5;
+  position: absolute;
+  top: 150px;
+  padding-left: 70px;
+  
+}
+.h1 h1{
+  color: white;
+  text-align: left;
+  line-height: 50px;
+}
+.h1 p{
+  color: gray;
+  text-align: left;
+  font-size:large;
+  line-height: 25px;
+}
+
+.h2 h1{
+  color: black;
+}
+.h11 {
+  z-index: 5;
+  bottom: 40px;
+  width: 400px;
+  height:80px ;
+  border-radius: 5px;
+  margin-left: 50px;
+  padding: 5px;
+}
+.h11 p{
+  padding-top: 10px;
+  line-height: 10px;
+  padding-left: 50px;
+}
+
+
+.j11 img:hover{
+  transform: scale(1.01);
+}
+.j21 img:hover{
+  transform: scale(1.01);
+}
+.j31 img:hover{
+  transform: scale(1.01);
+}
+.j41 img:hover{
+  transform: scale(1.01);
+}
+
+.j11{
+  z-index: 1;
+  position: relative;
+}
+/* .j21 :hover{
+  z-index: 5;
+  position: absolute;
+  top: 0px;
+} */
+.m1{
+  padding-top: 100px;
+}

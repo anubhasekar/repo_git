@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    
+    <link rel="stylesheet" href="{% static 'bootstrap/bootstrap-5.3.8-dist/css/bootstrap.min.css' %}"> 
+    <script src="{% static 'bootstrap/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js'  %}"></script>
+    <!-- <link rel="stylesheet" href="{% static 'css/home.css' %}"> -->
+<style>
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.e .e1{
+  animation: ani 10s linear infinite reverse backwards;
+}
+@keyframes ani{
+ from{
+  margin-left: 5%;
+ }
+ to{
+  margin-left: 30%;
+ }
+}
+
+
+#hbtn1:hover,#contact:hover,#about:hover{
+  transform:scale(1.1);
+}
+
+#hAbtn3:hover{
+  background-color: #d1f55e;
+  color: black;
+}
+
+#cardHA:hover,#card1HA:hover{
+  transform:scale(1.1);
+}
+
+#hAimg1:hover,#hAcol1:hover{
+  transform:scale(1.1);
+}
+/* .i2{
+  animation: ani1 5s ease-in reverse ;
+}
+@keyframes ani1{
+ from{
+    margin-top: -25%;;
+  }
+  to{
+    margin-top: 10%;
+  }
+}
+
+.i3{
+  animation: ani1 5s ease-in reverse ;
+}
+@keyframes ani1{
+ from{
+    margin-top: -25%;;
+  }
+  to{
+    margin-top: 10%;
+  }
+}
+.i4{
+  animation: ani1 5s ease-in reverse ;
+}
+@keyframes ani1{
+ from{
+    margin-top: -25%;;
+  }
+  to{
+    margin-top: 10%;
+  }
+} */
+
+
+/* .j11 img:hover{
+  transform: scale(1.01);
+}
+.j21 img:hover{
+  transform: scale(1.01);
+}
+.j31 img:hover{
+  transform: scale(1.01);
+}
+.j41 img:hover{
+  transform: scale(1.01);
+} */
+
+
+
+</style>
+</head>
+<body>
+  <form>
+    {% csrf_token %}
+  <header>
+    <div >
+        <video src="{% static 'picture/homepagevideo.mp4' %}" controls muted loop autoplay  style=" position: relative;z-index: 5;width: 100%; height: 100vh;object-fit: cover; "></video>
+    
+    </div>
+    <div >
+      <nav class="navbar  navbar-expand-lg bg-white rounded-2" style="margin: 30px;width: 85%; border-radius:5px ;padding: 10px; margin-left: 6%;  position: absolute;display: flex; justify-content: center; z-index:1000;top: 0; left: 0;padding: 10;" >
+                <div class="container-fluid" style="color: black;">
+                    <a class="navbar-brand" href="/">
+                        <img src="{% static 'picture/mainleaf.jpeg' %}" alt="" width="40" height="40" style="  border-radius: 5px;margin-left: 10px; margin-right: 10px; ">Earthly
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarTogglerDemo01" >
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 g-3"  >
+                        <li class="nav-item dropdown" >
+                            <a class="nav-link text-dark dropdown-toggle" aria-current="page"  href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" >
+                            Home
+                            </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item " href="/home/">Home A <div>For all solutions</div></a></li>
+                            <li><a class="dropdown-item " href="/HomeB/">Home B <div>For all energy solutions</div></a></li>
+                            <li><a class="dropdown-item " href="/HomeC/">Home C <div>For all esg consulting</div></a></li>
+                            <li><a class="dropdown-item " href="/HomeD/">Home D <div>For all environmental solutions</div></a></li>
+                        </ul>
+                        </li>
+                        <li class="nav-item dropdown" >
+                            <a class="nav-link text-dark dropdown-toggle" aria-current="page"   href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                             About
+                            <a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item " href="/aboutA/">About A <div>For all solutions</div></a></li>
+                                <li><a class="dropdown-item " href="/aboutB/">About B <div>For all energy solutions</div></a></li>
+                                <li><a class="dropdown-item " href="/aboutC/">About C <div>For all esg consulting</div></a></li>
+                                <li><a class="dropdown-item " href="/aboutD/">About D <div>For all environmental solutions</div></a></li>
+                            </ul>
+              
+                        </li>
+                        <li class="nav-item dropdown" ><a class="nav-link text-dark dropdown-toggle" aria-current="page" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Solutions</a>
+                          <ul class="dropdown-menu bg-body-tertiary" >
+                            <li style="color: lightgray;">Energy Solutions</li>
+                            <li><a class="dropdown-item " href="/solarenergy/">Solar Energy <div style="color: lightgray;">Harness the power of sun</div></a></li>
+                            <li><a class="dropdown-item " href="/windenergy/">Wind Energy <div style="color: lightgray;">clean energy for future</div></a></li>
+                            <li><a class="dropdown-item " href="/battery/">Battery storage <div style="color: lightgray;">store energy use smarter</div></a></li>
+                            <li><a class="dropdown-item " href="/EV/">EV Charging <div style="color: lightgray;">clean energy for future</div></a></li>
+                          </ul>
+                        </li>
+                        <li class="nav-item" ><a class="nav-link text-dark" href="/projects/">Projects</a></li>
+                        <li class="nav-item" ><a class="nav-link text-dark" href="/blog/">Blog</a></li>
+                        <li class="nav-item dropdown"><a  class="nav-link text-dark dropdown-toggle" aria-current="page"  href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" >Pages</a>
+                            <ul class="dropdown-menu bg-body-secondary">
+                                <li style="color: lightgray;">Quick Link</li>
+                                <li><a class="dropdown-item " href="/solutionslist/">Solutions List <div style="color: lightgray;"> For Whole website</div></a></li>
+                                <li><a class="dropdown-item " href="/solutionsgrid/">Solutions Grid<div style="color: lightgray;">For Whole website</div></a></li>
+                                <li><a class="dropdown-item " href="/projects/">Projects<div style="color: lightgray;">For Whole website</div></a></li>
+                                <li><a class="dropdown-item " href="/consultation/">Book a consultation<div style="color: lightgray;">For Whole website</div></a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <a href=""><img src="{% static 'picture/searchicon.png' %}" alt=""></a>
+
+                       <a class="nav-link" href="/contactus/">
+                        <div class="btn btn-dark p-2 rounded-1 px-3 "  style="width: 8rem;" >Contact us</div></a>
+                    </div>
+                </div>
+            </nav>
+    </div>
+   
+
+
+<div style="  z-index: 10;position: absolute;top: 0;left: 0;width: 100%;padding: 50px;" >
+  <div class="container">
+    <div class="row row-cols-2 row-cols-md-2 row-col-sm-1 align-tems-end" >
+    <div class="col g-0">
+      <div ><h6 class="px-2 text-center " style=" z-index: 10;position: absolute;top: 200px;background-color: gray; border-radius: 30px;color: white;padding-top:5px;font-size: 12px;padding-bottom: 0px;"><ul><li>Pioneering climate technology since 2019</li></ul></h6></div><br><br>
+      <div ><h1 style="z-index: 10;position: absolute;top:250px;color: rgb(180, 212, 75);font-size: 50px;"> Building a sustainable</h1></div>
+      <div><h1 style=" z-index: 10;position: absolute;top:300px;color: white;font-size: 50px;">future through innovation </h1></div>
+      <div ><h6 style="max-width: 700px;font-size: 15px;z-index: 10; position: absolute;top: 420px;color: white;float: left;text-align: left;">Earthly empowers organizations to achieve net-zero through precision eco-technology,
+         AI driven insights, and transformative green infrastructure delivered by the world's
+          leading sustainability team.</h6></div>
+        <div class=" d-flex  g-2 mt-4 flex-wrap" style=" z-index: 5;position: absolute;top: 470px;    gap: 10px;
+   ">
+        <a class="btn btn-lg rounded-1 px-4" id="hbtn1" style="color: black;background-color: rgb(180, 212, 75);font-size: 15px;">  Start your journey</a>
+        <a class="btn btn-lg rounded-1 px-4" id="hbtn1" style="color: black;background-color: white;font-size: 15px;">See our impact</a>
+      </div>
+    </div>
+    <div class="col d-none d-md-none d-lg-block">
+    <div  style="width: 100%;max-width:540px;margin-left: auto;">
+    <div class="card mb-3 " style="background-color: gray; border-radius: 5px;border-radius: 10px;z-index: 5;position: absolute;top: 250px;margin-right: 50px;" >
+  <div class="row g-0 align-items-center">
+    <div class="col-md-4">
+      <img src="{% static 'picture/home1.webp' %}" class="img-fluid rounded-4 w-100" alt="..." style="float: left;height: 200px;object-fit: cover;  padding: 10px;float: left;  ">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body" style="color: white;float: right;">
+        <h5 class="card-title" >Get free online consultant</h5>
+        <p class="card-text" >Schedule a free consultation to discover practical, results-driven solutions.</p>
+        <br>
+        <a style="padding: 20px;" class="nav-link " href="/contactus/">
+        <div class="btn btn-dark" id="contact">Contact us</div></a>
+      </div>
+    </div>
+    </div>
+  </div>
+  </div>
+  </div>
+</div>
+</div>
+</div>
+</header>
+
+<section>
+<div class=" position-absolute " style="border-top: 1px solid white;width: 100%;top: 580px;z-index: 5;position: absolute;">
+</div>
+  <div  style=" z-index: 5;position: absolute;margin-left:60px; top: 600px;">
+  <div class="container text-center " style="text-align: center;" >
+  <div class="row g-0">
+    <div class="col d-flex g-2" style="border-radius: 5px; "><img src="{% static 'picture/h1.webp' %}" alt="" style="width: 40px;height: 40px;border: 1px solid white;"><img src="{% static 'picture/h2.webp' %}" alt="" style="width: 40px;height: 40px;border: 1px solid white;"><img src="{% static 'picture/h3.webp' %}" alt="" style="width: 40px;height: 40px;border: 1px solid white;"><img src="{% static 'picture/h4.webp' %}" alt="" style="width: 40px;height: 40px;border: 1px solid white;"></div>
+    <div class="col" style="text-align: left;color: white;font-size: small"><p>Trusted by 300+ Worldwide clients for quality & excellence</p></div>
+  </div>
+  </div>
+</div>
+</section>
+
+<section class="e my-5">
+  <div >
+    <h5 style=" text-align: center;color: gray;">Helping and 500+ trusted by industry leaders</h5><br>
+    <div class="e1 text-nowrap" style="gap: 50px;"><span><img src="https://cdn.prod.website-files.com/6a8591aed97deee4df3b952d/6a8591aed97deee4df3b95c0_Trusted%20Logo%2001.svg" alt=""></span>    <span><img src="https://cdn.prod.website-files.com/6a8591aed97deee4df3b952d/6a8591aed97deee4df3b95bd_Trusted%20Logo%2002.svg" alt=""></span>   <span><img src="https://cdn.prod.website-files.com/6a8591aed97deee4df3b952d/6a8591aed97deee4df3b95be_Trusted%20Logo%2003.svg" alt=""></span>   <span><img src="https://cdn.prod.website-files.com/6a8591aed97deee4df3b952d/6a8591aed97deee4df3b95bf_Trusted%20Logo%2004.svg" alt=""></span><span><img src="https://cdn.prod.website-files.com/6a8591aed97deee4df3b952d/6a8591aed97deee4df3b95c0_Trusted%20Logo%2001.svg" alt=""></span><span><img src="https://cdn.prod.website-files.com/6a8591aed97deee4df3b952d/6a8591aed97deee4df3b95bd_Trusted%20Logo%2002.svg" alt=""></span>   <span><img src="https://cdn.prod.website-files.com/6a8591aed97deee4df3b952d/6a8591aed97deee4df3b95be_Trusted%20Logo%2003.svg" alt=""></span>   <span><img src="https://cdn.prod.website-files.com/6a8591aed97deee4df3b952d/6a8591aed97deee4df3b95bf_Trusted%20Logo%2004.svg" alt=""></span><span><img src="https://cdn.prod.website-files.com/6a8591aed97deee4df3b952d/6a8591aed97deee4df3b95c0_Trusted%20Logo%2001.svg" alt=""></span>
+    
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="my-5">
+    <div class="container text-center">
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-2">
+    <div class="col" style="text-align:left ;"><p class="text-nowrap text-center bg-body-secondary border-none rounded-1" style="width: 7rem; padding: 3px;">Proven impact</p></div>
+    <div class="col" style="text-align:left ;">
+      <h3>Innovating today for a greener tomorrow</h3>
+      <p>We partner with organizations to accelerate their sustainability journey through renewable energy, ESG strategy, and environmental technology. By combining innovation with measurable impact, we help businesses reduce emissions, improve efficiency, and create lasting value for communities & planet.</p>
+      <a class="nav-link " id="about" href="/aboutA/"><div class="btn btn-dark p-1 rounded-1"   >About us</div></a>
+    </div>
+  </div>
+</div>
+</div>
+</section>
+
+
+<section class="my-5 ">
+  <div class="g ">
+  <div class="container ">
+    <div class="card-group " style="gap: 25px;">
+
+<div class="card text-bg-light mb-3" style="max-width: 18rem;border: none;" id="cardHA">
+  <div class="card-header" style="float: top;"><img src="{% static 'picture/renewicon.png' %}" alt="" width="40px" height="40px" ><br><br><br><br></div>
+  <div class="card-body">
+    <h6 class="card-title">Renewable energy</h6>
+    <p class="card-text  text-secondary" style="font-size: 15px;line-height: 20px;">Design and implement clean energy systems that reduce emissions and improve</p>
+  </div>
+</div>
+<div class="card text-bg-light mb-3" style="max-width: 18rem;border: none;" id="cardHA">
+  <div class="card-header"><img src="{% static 'picture/esg1.png' %}" alt="" width="40px" height="40px"><br><br><br><br></div>
+  <div class="card-body">
+    <h6 class="card-title">ESG strategy & compliance</h6>
+    <p class="card-text  text-secondary" style="font-size: 15px;line-height: 20px;">Match crops and pests with the right products instantly with expert guidance</p>
+  </div>
+</div>
+<div class="card text-bg-light mb-3" style="max-width: 18rem;border: none;" id="cardHA">
+  <div class="card-header"><img src="{% static 'picture/co2.png' %}" alt="" width="40px" height="40px"><br><br><br><br></div>
+  <div class="card-body">
+    <h6 class="card-title">Carbon management</h6>
+    <p class="card-text  text-secondary" style="font-size: 15px;line-height: 20px;">Measure, reduce, and offset carbon emissions with data-driven strategies for a net zero future</p>
+  </div>
+</div>
+<div class="card text-bg-light mb-3" style="max-width: 18rem;border: none;" id="cardHA">
+  <div class="card-header"><img src="{% static 'picture/metr.png' %}" alt="" width="40px" height="40px"><br><br><br><br></div>
+  <div class="card-body">
+    <h6 class="card-title">Energy performance insights</h6>
+    <p class="card-text text-secondary" style="font-size: 15px;line-height: 20px;">Monitor energy consumption in real time with intelligent analytics to optimize efficiency
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="container-fluid bg-dark  ">
+  <div class="container my-5 py-5">
+  <!-- <div class="h"> 
+  <div class="h1"> -->
+  
+  <div class="row row-cols-1 row-cols-sm-1 row-cols-md-2 my-5">
+    <div class="col text-white">
+      <h6 class="badge" style="background-color:#324835; color: #d1f55e; padding: 8px 18px; font-size:15px;">
+        Our mission
+      </h6>
+
+      <h1>Accelerating the world's transition to net zero</h1>
+      <p class="pb-5">Our team of 280+ sustainability scientists, engineers, and strategists has deployed solutions across 42 countries, from community-scale solar projects to multi gigawatt renewable installations for Fortune 500 companies.</p>
+      <div class="h2">
+      <div class="container text-center ">
+        
+        <div class="row row-cols-2 gx-2 gy-2  row-cols-sm-2 row-cols-md-2 my-5" >
+          <div class="col cols-sm-1" id="hAcol1">
+            <div class="bg-white p-4 rounded-3 text-start text-black">
+            <h5 class="text-body-tertiary">Founded</h5>
+            <h3>2019</h3>
+            </div>
+          </div>
+          <div class="col cols-sm-1" id="hAcol1">
+            <div class="bg-white p-4 rounded-3 text-start text-black">
+            <h5 class="text-body-tertiary">Countries active</h5>
+            <h3>42</h3>
+            </div>
+          </div>
+          <div class="col cols-sm-1" id="hAcol1">
+            <div class="bg-white p-4 rounded-3 text-start text-black text-black">
+            <h5 class="text-body-tertiary">Team members</h5>
+            <h3>280+</h3>
+            </div>
+          </div>
+          <div class="col cols-sm-1" id="hAcol1">
+            <div class="bg-white p-4 rounded-3 text-start text-black">
+            <h5 class="text-body-tertiary">Awards won</h5>
+            <h3>38</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+    <div class="col cols-sm-1 col-md-1">
+      <img src="{% static 'picture/windmill1.webp' %}" alt="" width="500px" height="600px" style="position: relative;z-index: 6; " id="hAimg1">
+      <div  style="position: absolute;background-color: white;top: 2050px;z-index: 6;height: 80px; width: 400px;border-radius: 5px;margin-left: 50px;padding: 5px;">
+        <img src="{% static 'picture/world.png' %}" alt="" width="45px" height="45px" style="float: left;">
+        <p style="color: black;font-size: 15px;">Founded in 2009</p>
+        <p style="color: gray;font-size: 15px;">B-Corp Certified</p>
+      </div>
+    </div>
+   </div>
+  </div>
+</div>
+</div>
+
+</section>
+
+
+
+
+
+
+<section class=" my-5">
+  <div class="i">
+      <div class="container position-relative">
+        <div class="row row-cols-2 p-4">
+          <div class="col">
+            <p class="text-nowrap bg-body-secondary border-none rounded-1 text-center" style="width: 9rem; padding: 3px;">Featured solutions</p>
+            <h1>End to end</h1>
+            <h1>sustainability solutions</h1>
+          </div>
+          <div class="col">
+            <div class="d-grid gap-2 d-md-flex justify-content-md-end" >
+              <button type="button" id="hAbtn3" class="btn btn-dark position-absolute bottom-0 end-0">All solutions</div>
+            </div>
+          </div>
+        </div>
+    </div>
+  </div>
+
+</section> 
+  
+<section class=" container ">
+            <div class="col my-5 container">
+                <div class="i1 row gy-5 ">
+                    <div class="card mb-3 shadow" style="max-width: 1200px;border: none;">
+                        <div class="row g-0">
+                        <div class="col-md-2  p-3">
+                            <h6 style="color: gray;">//01</h6>
+                            <div class="  position-absolute bottom-0 start-0 p-3">
+                                <h1 >2x</h1>
+                                <h6 style="color: gray;">Energy savings</h6>
+                            </div>
+
+                        </div>
+                        <div class="col-md-4 " id="hAimg1">
+                            <img src="{% static 'picture/solar.webp' %}" class="img-fluid rounded-5 p-3 h-100" alt="...">
+                        </div>
+                        <div class="col-md-6">
+                        <div class="card-body">
+                          <div class="card-text">
+                            <img src="{% static 'picture/solar1.webp' %}" alt="" width="30px" height="30px">
+                          </div>
+                            <h5 class="card-title pt-3">Solar energy</h5>
+                            <p class="card-text text-body-secondary">Custom solar installations and smart-grid solutions that maximize energy yield and minimize carbon output.</p>
+                            <div class="gx-3" >
+                              <div class=" mt-5 btn btn-light gx-5" style="font-size:small;"> CONCEPTS</div>
+                              <div class=" mt-5 btn btn-light gx-5" style="font-size: small;"> PLANNING</div>
+                              <div class=" mt-5 btn btn-light gx-5" style="font-size:small;"> VISUALIZATION</div>
+                            </div>
+                        </div>
+                        </div>
+                        </div>
+                    </div>
+                    </div>
+
+                    <div class="i2 row gy-5 ">
+                    <div class="card mb-3 shadow" style="max-width: 1200px;border: none;" >
+                        <div class="row g-0">
+                        <div class="col-md-2  p-3">
+                            <h6 style="color: gray;">//02</h6>
+                            <div class="  position-absolute bottom-0 start-0 p-3">
+                                <h1 >2x</h1>
+                                <h6 style="color: gray;">Energy savings</h6>
+                            </div>
+
+                        </div>
+                        <div class="col-md-4 " id="hAimg1">
+                            <img src="{% static 'picture/wind.webp' %}" class="img-fluid rounded-5 p-3 h-100" alt="...">
+                        </div>
+                        <div class="col-md-6">
+                        <div class="card-body">
+                          <div class="card-text">
+                            <img src="{% static 'picture/windicon.webp' %}" alt="" width="30px" height="30px">
+                          </div>
+                            <h5 class="card-title pt-3">Wind energy</h5>
+                            <p class="card-text text-body-secondary">Onshore and offshore turbine deployments engineered for peak performance and environmental harmony.</p>
+                            <div class="gx-3" >
+                              <div class=" mt-5 btn btn-light gx-5" style="font-size:small;"> CONCEPTS</div>
+                              <div class=" mt-5 btn btn-light gx-5" style="font-size: small;"> PLANNING</div>
+                              <div class=" mt-5 btn btn-light gx-5" style="font-size:small;"> VISUALIZATION</div>
+                            </div>
+                        </div>
+                        </div>
+                        </div>
+                    </div>
+                    </div>
+
+                    <div class="i3 row gap-5 " >
+                    <div class="card mb-3 shadow" style="max-width: 1200px;border: none;">
+                        <div class="row g-0">
+                        <div class="col-md-2  p-3">
+                            <h6 style="color: gray;">//03</h6>
+                            <div class="  position-absolute bottom-0 start-0 p-3 ">
+                                <h1 >2x</h1>
+                                <h6 style="color: gray;">Energy savings</h6>
+                            </div>
+
+                        </div>
+                        <div class="col-md-4 " id="hAimg1"> 
+                            <img src="{% static 'picture/ev.webp' %}" class="img-fluid rounded-5 p-3 h-100" alt="...">
+                        </div>
+                        <div class="col-md-6">
+                        <div class="card-body">
+                          <div class="card-text">
+                            <img src="{% static 'picture/evicon.webp' %}" alt="" width="50px" height="50px">
+                          </div>
+                            <h5 class="card-title pt-3">EV charging</h5>
+                            <p class="card-text text-body-secondary">Strategic ESG frameworks and sustainability roadmaps tailored to your industry and growth stage.</p>
+                            <div class="gx-3" >
+                              <div class=" mt-5 btn btn-light gx-5" style="font-size:small;"> CONCEPTS</div>
+                              <div class=" mt-5 btn btn-light gx-5" style="font-size: small;"> PLANNING</div>
+                              <div class=" mt-5 btn btn-light gx-5" style="font-size:small;"> VISUALIZATION</div>
+                            </div>
+                        </div>
+                        </div>
+                        </div>
+                    </div>
+                    </div>
+
+                    <div class="i4 row gap-5 " >
+                    <div class="card mb-3 shadow" style="max-width: 1200px;border: none;">
+                        <div class="row g-0">
+                        <div class="col-md-2  p-3">
+                            <h6 style="color: gray;">//04</h6>
+                            <div class="  position-absolute bottom-0 start-0 p-3 ">
+                                <h1 >2x</h1>
+                                <h6 style="color: gray;">Energy savings</h6>
+                            </div>
+
+                        </div>
+                        <div class="col-md-4 " id="hAimg1">
+                            <img src="{% static 'picture/battery.webp' %}" class="img-fluid rounded-5 p-3 h-100" alt="...">
+                        </div>
+                        <div class="col-md-6 ">
+                        <div class="card-body">
+                          <div class="card-text">
+                            <img src="{% static 'picture/batteryicon.jpg' %}" alt="" width="30px" height="30px">
+                          </div>
+                            <h5 class="card-title pt-3 ">Battery storage</h5>
+                            <p class="card-text text-body-secondary">Advanced storage systems ensuring 24/7 renewable power availability and full grid resilience.</p>
+                            <div class="gx-3" >
+                              <div class=" mt-5 btn btn-light gx-5" style="font-size:small;"> CONCEPTS</div>
+                              <div class=" mt-5 btn btn-light gx-5" style="font-size: small;"> PLANNING</div>
+                              <div class=" mt-5 btn btn-light gx-5" style="font-size:small;"> VISUALIZATION</div>
+                            </div>
+                        </div>
+                        </div>
+                        </div>
+                    </div>
+</div>
+</div>
+
+
+</section>
+<section>
+  <div class="k bg-body-secondary my-5">
+    <div class="container text-center p-5 " >
+      <div class="row row-cols-1 row-cols-sm-1 row-cols-md-2">
+        <div class="col">
+              <img src="{% static 'picture/mandamelatree.webp' %}" class="img-fluid" alt="" width="600px" height="600px">
+        </div>
+        <div class="col text-start p-4">
+          <p class="text-nowrap bg-body-white border " style="width: 6rem;background-color: white; padding: 3px;">Why we are</p>
+          <h1>The intelligence behind every green decision</h1>
+          <p class="text-secondary">Our platform combines IoT sensor networks, machine learning, and expert human oversight to give you unparalleled visibility into your environmental performance.</p>
+        <div>
+          <img src="{% static 'picture/symb1.jpg' %}" alt="" width="30px" height="30px" style="float:left ;"> 
+          <h5>AI monitoring</h5>
+          <p class="text-secondary" style="text-indent: 35px;">Real-time AI-driven environmental monitoring across every asset and operation you manage.</p>
+        </div>
+        <div>
+          <img src="{% static 'picture/symb2.webp' %}" alt="" width="30px" height="30px" style="float:left ;">
+          <h5>Real time analytics</h5>
+          <p class="text-secondary">Instant visibility into energy consumption, emissions, and sustainability KPIs — in one place.</p>
+        </div>
+        <div>
+          <img src="{% static 'picture/symb.webp' %}" alt="" width="30px" height="30px" style="float:left ;">
+          <h5>Sustainability reporting</h5>
+          <p class="text-secondary">Automated GRI, SASB, and TCFD-aligned reports generated with a single click.</p>
+        </div>
+        <div>
+          <img src="{% static 'picture/symb4.jpg' %}" alt="" width="30px" height="30px" style="float:left ;">
+          <h5>Regulatory compliance</h5>
+          <p class="text-secondary">Stay ahead of EU Taxonomy, SEC climate disclosure, and local environmental regulations.</p>
+        </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+<section class="container">
+  <div class="l">
+ <div class="container position-relative">
+        <div class="row row-cols-2 p-4">
+          <div class="col">
+            <p class="text-nowrap bg-body-secondary border-none " style="width: 9rem; padding: 3px;border-radius: 3px;">Featured projects</p>
+            <h1>Accelerating the world's 
+              transition to net zero</h1>
+           
+          </div>
+          <div class="col-auto ">
+            <div class="d-grid gap-2 d-md-flex justify-content-md-evenly" >
+              <button type="button" id="hAbtn3" class="btn btn-dark position-absolute end-0">View all projects</div>
+            </div>
+          </div>
+        </div>
+    </div>  
+   <div class="conatiner my-5 ">
+     <div class="row row-cols-1 row-cols-md-2 row-cols-sm-1 gy-3 rounded-2 bg-body-tertiary p-3" style=" padding: 10px;">
+            <div class="col pb-2 " id="hAimg1">
+                <img src="{% static 'picture/mojave.webp' %}" alt="" width="100%" height="100%" class="rounded-2">
+            </div>
+            <div class="col  pb-2 rounded-2" style="background-color: white;">
+                <div>
+                    <p class="text-center rounded-5 p-1 my-4 ms-2 bg-body-tertiary" style="width: 8rem; "> Energy storage</p>
+                    <a href="" class="mb-5 " style="text-decoration: none;color: black;"><h1>Mojave solar complex</h1></a>
+                </div>
+                <div class="bg-body-tertiary p-3" style="padding: 20px;border-radius: 3px;margin: 10px;">
+                    <h3>Environmental impact</h3>
+                    <p class="text-secondary">Annual energy output</p>
+                    <h5>65,000 MWh / year</h5>
+                    <hr>
+                    <p class="text-secondary">Carbon reduction</p>
+                    <h5>35,500 tCO₂ saved</h5>
+
+                </div>
+                <div class="btn btn-dark mx-auto col-11 text-center ms-4 p-2 my-3" id="hAbtn3">view details</div>
+                
+                
+            </div>
+        </div>
+  </div>
+</div>
+
+</div>
+</section>
+
+<section >
+  <div class="m bg-body-secondary position-relative mt-5">
+    <div class="m1">
+      <div class="row justify-content-center" >
+        <div class="col-4 mt-5">
+          <div class="col-md-4 offset-md-3 bg-white text-center cols-sm-1 rounded-1 my-2" style="width: 8rem;">How we works</div>
+        </div>
+        <div class="row justify-content-center text-center p-3">
+          <h1 class="col-md-6 text-align-center">Our proven process for building exceptional experiences</h1>
+        </div>
+      </div>
+    </div>
+    <br><br>
+    <div class="container " >
+    <div class="card-group " style="gap: 25px;max-width: 1400px;" >
+      <div class="row row-cols-2 row-col-sm-2 row-cols-md-2 row-cols-lg-4" >
+        <div class="col">
+          <div class="card text-bg-white mb-3" style="max-width: 18rem;border: none;" >
+          <div class="card-header" style="float: top;background-color: white;"> <img src="{% static 'picture/discover.png' %}" alt="" width="30px" height="30px" style="float: right;">//01 <p> {Discover}</p> <br><br></div>
+          <div class="card-body">
+            <h6 class="card-title">Discover potential</h6>
+            <p class="card-text text-secondary">Deep-dive audit of your current environmental footprint, goals, and infrastructure landscape.</p>
+          </div>
+          </div>
+
+        </div>
+
+        <div class="col">
+          <div class="card text-bg-white mb-3" style="max-width: 18rem;border: none;">
+          <div class="card-header" style="background-color: white;"><img src="{% static 'picture/plan.png' %}" alt="" width="30px" height="30px" style="float: right;">//02 <p> {Plan} </p><br><br></div>
+          <div class="card-body">
+            <h6 class="card-title">Strategic planning</h6>
+            <p class="card-text text-secondary">Tailored sustainability roadmap with clear milestones, KPIs, and investment models.</p>
+          </div>
+          </div>
+
+        </div>
+
+        <div class="col">
+          <div class="card text-bg-white mb-3" style="max-width: 18rem;border: none;" >
+          <div class="card-header" style="background-color: white;"><img src="{% static 'picture/implement.png' %}" alt="" width="30px" height="30px" style="float: right;">//03 <p> {Implement}</p><br><br></div>
+          <div class="card-body">
+            <h6 class="card-title">Bring it to life</h6>
+            <p class="card-text text-secondary">Expert deployment of eco-tech solutions seamlessly integrated into your operations.</p>
+          </div>
+          </div>
+
+        </div>
+        <div class="col">
+          <div class="card text-bg-white mb-3" style="max-width: 18rem;border: none;" >
+          <div class="card-header" style="background-color: white;"><img src="{% static 'picture/measure.png' %}" alt="" width="30px" height="30px" style="float: right;">//04 <p> {Measure}</p><br><br></div>
+          <div class="card-body">
+            <h6 class="card-title">Progress Tracking</h6>
+            <p class="card-text text-secondary">Continuous monitoring, reporting, and optimization to maximize environmental.</p>
+          </div>
+          </div>
+        </div>
+      </div>
+
+</div>
+
+</div>
+</section>
+<section>
+<div class=" bg-body-secondary py-5">
+   <div class="container position-relative bg-body-secondary " >
+        <div class="row row-cols-2 p-4" >
+          <div class="col" >
+            <p class="text-nowrap border-none " style="width: 6rem; padding: 3px;border-radius: 3px;background-color: white;">Testimonials</p>
+            <h1 >Trusted by organizations
+                making a difference</h1>
+           
+          </div>
+          <div class="col-auto ">
+            <div class="d-grid gap-2 d-md-flex justify-content-md-evenly" >
+              <button type="button" class="btn btn-dark position-absolute end-0 top-50" id="hAbtn3">Start your journey</div>
+            </div>
+          </div>
+        </div>
+   
+
+
+<div class="container bg-body-secondary my-5 " style="font-size:12px;">
+  <div class=" container row g-2 bg-body-light " >
+    <div class="col-lg-4 col-md-8 col-sm-12 "> 
+      <div class="card mb-3 " style="max-width: 540px; border: none;">
+        <div class="row g-0"> 
+          <div class="col-md-4">
+            <img src="{% static 'picture/sara.webp' %}"  alt="..." width="75px" height="75px" style="padding: 7px;">
+          </div>
+          <div class="col-md-8">
+            <div class="card-body">
+              <p style="float: right;">//01</p>
+              <h5 class="card-title justify-content-start">Sarah Mitchell</h5>
+              <p class="card-text fs-6">Sustainability Director</p>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-4 col-md-8 col-sm-12 ">
+       <div class="card mb-3 " style="max-width: 540px; border: none;">
+        <div class="row g-0">
+          <div class="row-md-4 ">
+            <img src="{% static 'picture/5stars.webp' %}"  alt="..." width="120px" height="50px" style="padding: 7px;">
+          </div>
+          <div class="row-md-4 g-0">
+            <div class="card-body ">
+              <p class="card-text fs-6">"The design quality is exceptional. Earthly perfectly balances professionalism with environmental storytelling, making it an excellent choice for clean energy."</p>
+            </div>
+          </div>
+        </div>
+    </div>
+    </div>
+    <div class="col-lg-4 col-md-8 col-sm-12">
+        <div class="card mb-3 " style="max-width: 540px; border: none;">
+        <div class="row g-0">
+          <div class="col-md-4">
+            <img src="{% static 'picture/emily.webp' %}"  alt="..." width="75px" height="75px" style="padding: 7px;">
+          </div>
+          <div class="col-md-8">
+            <div class="card-body">
+              <p style="float: right;">//03</p>
+              <h5 class="card-title">Emily Rodriguez</h5>
+              <p class="card-text fs-6">Marketing Director,</p>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="row g-2 bg-body-light ">
+    <div class="col-lg-4 col-md-8 col-sm-12">
+      <div class="card mb-3 " style="max-width: 540px; border: none;">
+        <div class="row g-0">
+          <div class="row-md-4">
+            <img src="{% static 'picture/5stars.webp' %}"  alt="..." width="120px" height="50px" style="padding: 7px;">
+          </div>
+          <div class="row-md-4">
+            <div class="card-body">
+              <p class="card-text fs-6">“Their team helped us reduce operational emissions while improving efficiency across multiple facilities. The process was seamless, and the results exceeded our expectations.”</p>
+            </div>
+          </div>
+        </div>
+    </div>
+    </div>
+    <div class="col-lg-4 col-md-8 col-sm-12 ">
+      <div class="card mb-3 " style="max-width: 540px; border: none;">
+        <div class="row g-0">
+          <div class="col-md-4">
+            <img src="{% static 'picture/james.webp' %}"  alt="..." width="75px" height="75px" style="padding: 7px;">
+          </div>
+          <div class="col-md-8 ">
+            <div class="card-body">
+              <p style="float: right;">//02</p>
+              <h5 class="card-title">James Carter</h5>
+              <p class="card-text fs-6">Founder, EcoVolt Solutions</p>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-4 col-md-8 col-sm-12 h-100">
+
+        <div class="card mb-3 " style="max-width: 540px; border: none;">
+        <div class="row g-0">
+          <div class="row-md-4">
+            <img src="{% static 'picture/5stars.webp' %}"  alt="..." width="120px" height="50px" style="padding: 7px;">
+          </div>
+          <div class="row-md-4">
+            <div class="card-body">
+              <p class="card-text fs-6">"From responsive performance to beautifully crafted sections, Earthly exceeded our expectations. Customizing the template was simple, and it elevated our brand image."</p>
+            </div>
+          </div>
+        </div>
+    </div>
+    </div>
+  </div>
+</div>
+
+  </div>
+</section>
+<section class="py-5">
+  <div class="n ">
+    <div class="container position-relative" >
+        <div class="row row-cols-2 p-4" >
+          <div class="col" >
+            <p class="text-nowrap border-none bg-body-secondary text-center rounded-2" style="width: 3rem; padding: 3px;">Blog</p>
+            <h1 >Latest blog & insights
+                  from our team</h1>
+           
+          </div>
+          <div class="col-auto">
+            <div class="d-grid gap-2 d-md-flex justify-content-md-evenly" >
+              <button type="button" class="btn btn-dark position-absolute end-0 bottom-0" id="hAbtn3">Read all articles</div>
+            </div>
+          </div>
+        </div>
+    </div> 
+  </div>
+  <br><br>
+  
+<div class="container">
+        <div class="row row-cols-2 row-cols-md-2 row-cols-sm-1 g-4">
+            <div class="col"> 
+
+            <div class="card h-100 mb-3 border bg-body-tertiary" style="max-width: 600px;">
+                <div class="row g-3">
+                    <div class="col-md-6" id="hAimg1">
+                        <img src="{% static 'picture/carbon.webp' %}" class="img-fluid rounded-5  p-4 " alt="..." width="300px" height="300px">
+                    </div>
+                    <div class="col-md-6 ">
+                        <div class="card-body">
+                          <span><h6 class="card-text"><small class="text-body-secondary" style="float: right;" >5 min read</small></span><span></h6><h4 class="card-text btn text-center rounded-5 p-1 my-4 ms-2 " style="width: 8rem; background-color: white;">Carbon markets</h4></span>                         
+                          <h5 class="card-title"><a href=""></a> The Future of Voluntary Carbon Credits in a Net Zero Economy</a></h5>
+                          <div class="btn btn-light mt-5 col-sm-6 col-md-6" style="background-color: white;">Start reading</div>  
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+            <div class="col">
+            <div class="card h-100 mb-3 border bg-body-tertiary" style="max-width: 600px;">
+                <div class="row g-3">
+                    <div class="col-md-6" id="hAimg1">
+                        <img src="{% static 'picture/esg.webp' %}" class="img-fluid rounded-5  p-4" alt="..." width="300px" height="300px">
+                    </div>
+                    <div class="col-md-6 ">
+                        <div class="card-body">
+                          <span><h6 class="card-text"><small class="text-body-secondary" style="float: right;" >8 min read</small></span><span></h6><h4 class="card-text btn text-center rounded-5 p-1 my-4 ms-2 " style="width: 3rem;background-color: white;">ESG</h4></span>                         
+                          <h5 class="card-title"><a href=""></a> ESG Reporting: Best Practices for Modern Businesses</a></h5>
+                          <div class="btn btn-light mt-5" style="background-color: white;">Start reading</div>  
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+            <div class="col">
+               <div class="card h-100 mb-3 border bg-body-tertiary" style="max-width: 600px;">
+                <div class="row g-3">
+                    <div class="col-md-6" id="hAimg1">
+                        <img src="{% static 'picture/renew.webp' %}" class="img-fluid rounded-5  p-4" alt="..." width="300px" height="300px">
+                    </div>
+                    <div class="col-md-6 ">
+                        <div class="card-body">
+                          <span><h6 class="card-text"><small class="text-body-secondary" style="float: right;" >5 min read</small></span><span></h6><h4 class="card-text btn text-center rounded-5 p-1 my-4 ms-2 " style="width: 10rem;background-color: white; ">Renewable energy</h4></span>                         
+                          <h5 class="card-title"><a href=""></a> How Renewable Energy Is Reshaping Global Industry</a></h5>
+                          <div class="btn btn-light mt-5" style="background-color: white;">Start reading</div>  
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+            <div class="col">
+              <div class="card h-100 mb-3 bg-body-tertiary border" style="max-width: 600px;">
+                <div class="row g-3">
+                    <div class="col-md-6" id="hAimg1">
+                        <img src="{% static 'picture/climate.webp' %}" class="img-fluid rounded-5  p-4" alt="..." width="300px" height="300px">
+                    </div>
+                    <div class="col-md-6 ">
+                        <div class="card-body">
+                          <span><h6 class="card-text"><small class="text-body-secondary" style="float: right;" >6 min read</small></span><span></h6><h4 class="card-text btn text-center rounded-5 p-1 my-4 ms-2 " style="width: 8rem;background-color: white; ">Climate action</h4></span>                         
+                          <h5 class="card-title"><a href=""></a> Building Climate-Resilient Businesses Through Sustainability</a></h5>
+                          <div class="btn  mt-5" style="background-color: white;">Start reading</div>  
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+
+   
+            </div>
+        </div>
+        </div>
+
+</section><br><br>
+<footer>
+  <div class="o" style="background-color: black;padding: 20px;position: relative;">
+    
+    <div class="container">
+      <div class="row row-cols-1 row-cols-sm-1 row-cols-md-2 g-5">
+        <div class="col">
+          <img src="{% static 'picture/greenleaf.svg' %}" alt="" width="100px" height="100px">
+          <p style="color: gray;">Pioneering eco-technology solutions that empower organizations to achieve measurable, lasting sustainability impact.</p>
+        </div>
+        <div class="col">
+          <p style="color: white;">NEWSLETTER</p>
+          <p style="color: gray;">Join our newsletter for the latest in real</p>
+          <div class="form-floating mb-3 ">
+            <input type="email" class="form-control"  id="floatingInputDisabled" placeholder="name@example.com" disabled style="position: relative;">
+            <label for="floatingInputDisabled">Enter your email address</label><a class="btn btn-lg rounded-1 px-4 end-0" style="color: black;background-color: rgb(180, 212, 75);font-size: 15px;position: absolute; top: 5px;margin-right: 5px;">  Subscribe</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="o1 position-absolute " style="border-top: 1px solid gray;width: 90%;top: 200px;"></div><br><br>
+    <div class="o2">
+      
+      <div class="container ">
+        <div class="row row-cols-1 row-cols-sm-1 row-cols-md-6">
+          <div class="col" style="line-height: 10px;">
+            <h6 style="color: white;">QUICK LINKS</h6>
+            <p ><a href="/home/" style="color: gray;text-decoration: none;">Home A</a></p>
+            <p><a href="/HomeB/" style="color: gray;text-decoration: none;">Home B</a></p>
+            <p><a href="/aboutA/" style="color: gray;text-decoration: none;">About A</a></p>
+            <p><a href="/solarenergy/" style="color: gray;text-decoration: none;">Solar Energy</a></p>
+            <p><a href="/projects/" style="color: gray;text-decoration: none;">Projects</a></p>
+          </div>
+          <div class="col" style="line-height: 10px;">
+            <h6 style="color: white;">COMPANY</h6>
+            <p ><a href="/blog/" style="color: gray;text-decoration: none;">Blog</a></p>
+            <p><a href="" style="color: gray;text-decoration: none;">Careers</a></p>
+            <p><a href="" style="color: gray;text-decoration: none;">Awards</a></p>
+            <p><a href="" style="color: gray;text-decoration: none;">Our team</a></p>
+            <p><a href="" style="color: gray;text-decoration: none;">Certifications</a></p>
+          </div>
+          <div class="col" style="line-height: 10px;">
+          
+          </div>
+          <div class="col" style="line-height: 10px;">
+
+          </div>
+          <div class="col" style="line-height: 10px;">
+            <h6 style="color: white;">LOCATION</h6>
+            <p ><a href="" style="color: gray;text-decoration: none;">1234 Wellness Avenue,</a></p>
+            <p ><a href="" style="color: gray;text-decoration: none;">Chicago, IL 60611</a></p><br>
+            <h6  style="color: white;">SOCIAL</h6>
+            <p><a href="" style="color: gray;text-decoration: none;">Linkedin</a></p>
+            <p><a href="" style="color: gray;text-decoration: none;">Instagram</a></p>
+            
+          </div>
+          <div class="col" style="line-height: 10px;">
+            <h6 style="color: white;">EMAIL</h6>
+            <p ><a href="" style="color: gray;text-decoration: none;">hello@example.com</a></p>
+            <p ><a href="" style="color: gray;text-decoration: none;">support@example.com</a></p><br>
+            <h6  style="color: white;">PHONE</h6>
+            <p><a href="" style="color: gray;text-decoration: none;">(555) 123 345</a></p>
+            <p><a href="" style="color: gray;text-decoration: none;">(415) 672 894</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="o3 position-absolute " style="border-top: 1px solid gray;width: 90%;top: 450px;"></div><br><br>
+    <div>
+      <h1  class="d-sm-" style="color: gray;font-size: 250px;text-align: center;">EARTHLY</h1>
+    </div>
+
+  </div>
+</footer>
+</form>
+</body>
+</html>
