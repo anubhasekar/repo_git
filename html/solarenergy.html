@@ -327,10 +327,26 @@
         <div class="col">
           <p style="color: white;">NEWSLETTER</p>
           <p style="color: gray;">Join our newsletter for the latest in real</p>
-          <div class="form-floating mb-3 ">
-            <input type="email" class="form-control"  id="floatingInputValue" placeholder="name@example.com"  style="position: relative;">
-            <label for="floatingInputValue">Enter your email address</label><a class="btn btn-lg rounded-1 px-4 end-0" style="color: black;background-color: rgb(180, 212, 75);font-size: 15px;position: absolute; top: 5px;margin-right: 5px;">  Subscribe</a>
+          <form action="">
+            {% csrf_token %}
+          <div class="form-floating mb-3 " id="text">
+            <input type="email" name="Email" class="form-control"  id="floatingInputValue"  placeholder="name@example.com" style="position: relative;">
+            <label for="floatingInputValue" >Enter your email address</label><a class="btn btn-lg rounded-1 px-4 end-0" id="submit" style="color: black;background-color: rgb(180, 212, 75);font-size: 15px;position: absolute; top: 5px;margin-right: 5px;">  Subscribe</a>
           </div>
+          </form>
+          <script>
+                    document.getElementById("submit").addEventListener("click",()=>{
+                       
+                        let text1=document.getElementById("text");
+                        text1.style.height="50px";
+                        text1.style.width="100px";
+                        text1.style.textAlign="center";
+                        text1.style.backgroundColor="rgb(181, 242, 67)";
+                        text1.innerHTML="<p> subscribed</p>";
+                        
+                    })
+
+                 </script>
         </div>
       </div>
     </div>

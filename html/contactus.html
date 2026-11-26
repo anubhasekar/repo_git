@@ -113,39 +113,61 @@
             </div>
             </div>
             <div class="col mt-5 " style="background-color: white;">
-                 <form method="POST" autocomplete="off">
+                 <form method="POST" autocomplete="off" action=""  >
                 {% csrf_token %}
-                <div class="mb-3 p-4 " id="text">
+                <div class="mb-3 p-4 " id="text" >
+                   
                     <label for="inputname1" class="form-label fw-bold ">Full name</label>
                     <input type="text" name="Full name"  class="form-control p-3 bg-body-tertiary" id="inputname1"  placeholder="Enter your full name" aria-label="Disabled input example" required>
                     <label for="inputEmail4" class="form-label fw-bold mt-4">Email</label>
                     <input type="email" name="Email" class="form-control p-3 bg-body-tertiary" id="inputEmail4"  placeholder="Jimmy@example.com" aria-label="Disabled input example" required>
                     <label for="inputphonenumber1" class="form-label fw-bold mt-4">Phone number</label>
-                    <input type="text"  name="Phone number" class="form-control p-3 bg-body-tertiary" id="inputphonenumber1" placeholder="Enter your number" aria-label="Disabled input example" required>
+                    <input type="tel" maxlength="10" name="Phone number"   class="form-control p-3 bg-body-tertiary" id="inputphonenumber1" placeholder="Enter your number" aria-label="Disabled input example" required>
                     <label for="FormControlTextarea1" class="form-label fw-bold mt-4">Message</label>
                     <textarea class="form-control bg-body-tertiary" min="5"  name="Message" id="FormControlTextarea1"  rows="15" placeholder="Type your message" aria-label="Disabled input example" required></textarea>
                     
-                    <button type="submit" class="btn  mx-auto col-12 mt-5 p-3 text-dark " id="submit" style="background-color: rgb(181, 242, 67);" >Send message</button> 
+                    <a href="/contactus1.html/"><button type="submit" class="btn  mx-auto col-12 mt-5 p-3 text-dark " id="submit" style="background-color: rgb(181, 242, 67);" >Send message</button> </a>
+                    
+               
                 </div>
                  </form>
+                 
                  <script>
+                    
                     document.getElementById("submit").addEventListener("click",()=>{
-                       
                         let text1=document.getElementById("text");
                         text1.style.height="1000px";
                         text1.style.textAlign="center";
-                        text1.style.backgroundColor="rgb(181, 242, 67)";
-                        text1.innerHTML="<p> Thank you for your submission! </p>";
-                        
+                        text1.style.backgroundColor="rgb(181, 242, 67)"; 
+                        text1.innerHTML="<p> Thank you for your submission! </p>"; 
+                                  
+            
                     })
+                    </script>
+                     <!-- <script>
+                         document.getElementById("submit").addEventListener("click",()=>{
+                        let text1=document.getElementById("text");
+                        text1.style.height="1000px";
+                        text1.style.textAlign="center";
+                        text1.style.backgroundColor="rgb(181, 242, 67)"; 
+                        display()
 
-                 </script>
+                        function display(){
+                            let text1=document.getElementById("text");
+                            text1.innerHTML="<p> Thank you for your submission! </p>";
+
+                        }
+                    
+                     </script> -->
+                                                             
+                 
                
             </div>
         </div>
 
     </div>
 </section>
+
 <section style="background-color: white;" class="py-5">
     <div class="container my-5 text-center" >
         <p class="badge bg-secondary rounded-2 p-2 text-center" style="width: 3rem;">FAQS</p>
@@ -157,7 +179,7 @@
             </button>
         </p>
         <div class="collapse" id="collapseExample">
-            <div class="card card-body col-8" style="background-color: lightgray; color: gray;">
+            <div class="card card-body col-8 bg-body-tertiary" style=" color: gray;">
                 We provide modern Webflow solutions for green energy, sustainability, and environmental businesses, with ready-made pages to showcase services, projects, and expertise.  </div>
             </div>
        
@@ -168,7 +190,7 @@
             </button>
         </p>
         <div class="collapse" id="collapseExample1">
-            <div class="card card-body col-8" style="background-color: lightgray; color: gray;">
+            <div class="card card-body col-8 bg-body-tertiary" style=" color: gray;">
                 Our solutions help you build a strong online presence, showcase your expertise, attract more potential clients, and create a professional brand that supports long-term business growth.
 
             </div>
@@ -180,7 +202,7 @@
             </button>
         </p>
         <div class="collapse" id="collapseExample2">
-            <div class="card card-body col-8" style="background-color: lightgray; color: gray;">
+            <div class="card card-body col-8 bg-body-tertiary" style=" color: gray;">
                 Yes. We provide guidance on environmental compliance, permitting, and regulatory requirements to help projects meet industry standards and local regulations.
             </div>
         </div>
@@ -191,7 +213,7 @@
             </button>
         </p>
         <div class="collapse" id="collapseExample3">
-            <div class="card card-body col-8" style="background-color: lightgray; color: gray;">
+            <div class="card card-body col-8 bg-body-tertiary" style=" color: gray;">
                 We work with green energy companies, sustainability agencies, environmental organizations, clean tech startups, and eco-focused businesses.            </div>
         </div>
 
@@ -201,7 +223,7 @@
             </button>
         </p>
         <div class="collapse " id="collapseExample4">
-            <div class="card card-body  col-8" style="background-color: lightgray; color: gray;">
+            <div class="card card-body  col-8 bg-body-tertiary" style=" color: gray;">
                 Simply contact us to discuss your goals. We'll help you choose the right solution and guide you through every step of the process.          </div>
             </div>
        
@@ -220,10 +242,26 @@
         <div class="col">
           <p style="color: white;">NEWSLETTER</p>
           <p style="color: gray;">Join our newsletter for the latest in real</p>
-          <div class="form-floating mb-3 ">
-            <input type="email" class="form-control"  id="floatingInputValue" placeholder="name@example.com"  style="position: relative;">
-            <label for="floatingInputValue">Enter your email address</label><a class="btn btn-lg rounded-1 px-4 end-0" style="color: black;background-color: rgb(180, 212, 75);font-size: 15px;position: absolute; top: 5px;margin-right: 5px;">  Subscribe</a>
+          <form action="">
+          
+          <div class="form-floating mb-3 " id="txt">
+            <input type="email" name="Email" class="form-control"  id="floatingInputValue"  placeholder="name@example.com" style="position: relative;">
+            <label for="floatingInputValue" >Enter your email address</label><a class="btn btn-lg rounded-1 px-4 end-0" id="submit1" style="color: black;background-color: rgb(180, 212, 75);font-size: 15px;position: absolute; top: 5px;margin-right: 5px;">  Subscribe</a>
           </div>
+          </form>
+          <script>
+                    document.getElementById("submit1").addEventListener("click",()=>{
+                       
+                        let txt1=document.getElementById("txt");
+                        txt1.style.height="50px";
+                        txt1.style.width="100px";
+                        txt1.style.textAlign="center";
+                        txt1.style.backgroundColor="rgb(181, 242, 67)";
+                        txt1.innerHTML="<p> subscribed</p>";
+                        
+                    })
+
+                 </script>
         </div>
       </div>
     </div>
