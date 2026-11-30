@@ -113,7 +113,7 @@
             </div>
             </div>
             <div class="col mt-5 " style="background-color: white;">
-                 <form method="POST" autocomplete="off" action=""  >
+                 <form method="POST" autocomplete="off" action="" id="form" >
                 {% csrf_token %}
                 <div class="mb-3 p-4 " id="text" >
                    
@@ -126,23 +126,32 @@
                     <label for="FormControlTextarea1" class="form-label fw-bold mt-4">Message</label>
                     <textarea class="form-control bg-body-tertiary" min="5"  name="Message" id="FormControlTextarea1"  rows="15" placeholder="Type your message" aria-label="Disabled input example" required></textarea>
                     
-                    <a href="/contactus1.html/"><button type="submit" class="btn  mx-auto col-12 mt-5 p-3 text-dark " id="submit" style="background-color: rgb(181, 242, 67);" >Send message</button> </a>
+                    <button type="submit" onclick="textmsg(event)" class="btn  mx-auto col-12 mt-5 p-3 text-dark " id="submit" style="background-color: rgb(181, 242, 67);" >Send message</button> 
                     
                
                 </div>
                  </form>
-                 
-                 <script>
-                    
-                    document.getElementById("submit").addEventListener("click",()=>{
-                        let text1=document.getElementById("text");
-                        text1.style.height="1000px";
-                        text1.style.textAlign="center";
-                        text1.style.backgroundColor="rgb(181, 242, 67)"; 
-                        text1.innerHTML="<p> Thank you for your submission! </p>"; 
-                                  
-            
-                    })
+                 <script >
+                    function textmsg(event){
+                        event.preventDefault();
+                        let form=document.getElementById("form");
+                        let form1=new FormData(form);
+                        fetch("" ,{
+                            method:"POST",
+                            body:form1,
+                        }).then(response=>{
+                            if(response.ok){
+                               let text1= document.getElementById("text");
+                               text1.style.height="1000px";
+                               text1.style.textAlign="center";
+                               text1.style.backgroundColor="rgb(181, 242, 67)";
+                               text1.innerHTML="<p> Thank you for your submission! </p>";
+                               form.reset();
+                                
+                            }
+                        });
+                       
+                     }
                     </script>
                      <!-- <script>
                          document.getElementById("submit").addEventListener("click",()=>{
@@ -150,11 +159,7 @@
                         text1.style.height="1000px";
                         text1.style.textAlign="center";
                         text1.style.backgroundColor="rgb(181, 242, 67)"; 
-                        display()
-
-                        function display(){
-                            let text1=document.getElementById("text");
-                            text1.innerHTML="<p> Thank you for your submission! </p>";
+                        text1.innerHTML="<p> Thank you for your submission! </p>";
 
                         }
                     
